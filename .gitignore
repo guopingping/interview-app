@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+*.tsbuildinfo
+.DS_Store
+
+# 本地面试资料，不入库
+workstream-full-system-design-interview.md
+丝旺尼.md
